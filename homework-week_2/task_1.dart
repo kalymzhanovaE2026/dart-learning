@@ -1,7 +1,10 @@
 void main() {
-  List<int> numbers = [1, 2, 3, 4];
+  Phone p = Phone();
+  print(p.brand);
+}
 
-  for (int i = numbers.length - 1; i >= 0; i--) {
-    print(numbers[i]);
-  }
+class Phone {
+  String brand = 'Iphone';
+  String color = 'Black';
+  int workingTime = 0;
 }
